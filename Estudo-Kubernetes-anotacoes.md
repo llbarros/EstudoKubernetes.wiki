@@ -29,10 +29,10 @@ Para consultar pods voce pode usar o comando:
 kubectl get pods
 
 Para deletar um pod voce pode utilizar o comando delete.
-kubectl delete nomedopod 
+kubectl delete pod nomedopod 
 
 Para editar um pod voce pode utilizar o comando edit.
-kubectl edit nomedopod 
+kubectl edit pod nomedopod 
 O comando acima vai abrir o yml para voce editar e depois fechar (nao sei se na cloud funciona assim)
 
 Para aplicar novamente o pod com uma alteracao, eh so dar apply igual o primeiro comando acima.
