@@ -25,6 +25,9 @@ Apos criado o arquivo declarativo tu precisa aplicar o mesmo no kubernetes, ex:
 kubectl apply -f caminhodoarquivo.yml
 
 Comandos uteis:
+Para consultar pods voce pode usar o comando:
+kubectl get pods
+
 Para deletar um pod voce pode utilizar o comando delete.
 kubectl delete nomedopod 
 
@@ -34,4 +37,6 @@ O comando acima vai abrir o yml para voce editar e depois fechar (nao sei se na 
 
 Para aplicar novamente o pod com uma alteracao, eh so dar apply igual o primeiro comando acima.
 kubectl apply -f caminhodoarquivo.yml
+
+
 
