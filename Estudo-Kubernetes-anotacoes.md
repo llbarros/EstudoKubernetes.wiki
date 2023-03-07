@@ -38,5 +38,6 @@ O comando acima vai abrir o yml para voce editar e depois fechar (nao sei se na 
 Para aplicar novamente o pod com uma alteracao, eh so dar apply igual o primeiro comando acima.
 kubectl apply -f caminhodoarquivo.yml
 
-
-
+Para executar o pod de maneira interativa, tipo o docker exec o kubernetes tambem possui que eh o:
+kubectl exec -it portal-noticias -- bash
+curl localhost
