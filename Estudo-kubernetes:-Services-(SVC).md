@@ -2,3 +2,6 @@ As services servem para adicionar enderecos para os pods, assim os pods nao fica
 
 ClusterIP: Servem para nada mais nada menos para fazer comunicacao entre os pods dentro do cluster, lembrando que este clusterIP eh interno entao, nao podera ser consultado de fora, e cada pod deve ter um service clusterip para se comunicar entre si, ou seja se temos 4 pods e 4 pods devem se comunicar, os 4 precisam ter o cluster, caso contrario ele nao se comunica ele apenas consulta e nao pode ser consultado.
 
+NodePort: O node port eh utilizado para externalizar sua aplicacao dentro fora do kubernetes no ambiente (interno) entao, imagine um onprimeses, voce estaria externalizando sua app para o onpremises e nao para o mundo externo (internet).
+
+LoadBalancer: Eh o mesmo que configMap e Nodeport juntos, mas pode externalizar para o mundo externo, entao imagine que voce esteja na nuvem, azure, aws google e etc, com ele voce pode criar um IP externo e vincular a um DNS se quiser.
