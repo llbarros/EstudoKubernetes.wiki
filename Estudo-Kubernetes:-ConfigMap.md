@@ -13,3 +13,9 @@ Sintax para adicionar o configmap inteiro:
           name: portal-configmap
 
 Sintax para adicionar um configmap especifico OBS: Este substitui o outro caso tenha um com o mesmo nome no configmap anterior:
+    env:
+      - name: IP_SISTEMA
+        valueFrom:
+          configMapKeyRef:
+            name: db-configmap
+            key: TESTE
