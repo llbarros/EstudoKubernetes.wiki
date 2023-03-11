@@ -8,14 +8,14 @@ Para criar um configmap a sintax esta dentro do projeto. Mas vale alencar que eh
 Para vincular um configmap a um pod basta adicionar a seguinte sintax dentro de "spec:":
 
 Sintax para adicionar o configmap inteiro:
-    envFrom:
-      - configMapRef:
-          name: portal-configmap
+`    envFrom:`
+      `- configMapRef:`
+          `name: portal-configmap`
 
 Sintax para adicionar um configmap especifico OBS: Este substitui o outro caso tenha um com o mesmo nome no configmap anterior:
-    env:
-      - name: IP_SISTEMA
-        valueFrom:
-          configMapKeyRef:
-            name: db-configmap
-            key: TESTE
+`    env:`
+      `- name: IP_SISTEMA`
+        `valueFrom:`
+          `configMapKeyRef:`
+            `name: db-configmap`
+            `key: TESTE`
